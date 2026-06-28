@@ -51,7 +51,7 @@ export default function DashboardIllustration() {
                   key={i}
                   initial={{ height: 0 }}
                   animate={{ height: `${h}%` }}
-                  transition={{ delay: i * 0.05 + 0.5, duration: 0.6, ease: "easeOut" }}
+                  transition={{ delay: i * 0.05 + 0.5, duration: 0.6, ease: [0.25, 0.1, 0.25, 1] as const }}
                   className="flex-1 rounded-sm bg-gradient-to-t from-indigo-600 to-indigo-400 opacity-80"
                 />
               )
