@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { CheckCircle, XCircle, MinusCircle } from "lucide-react";
 
-const rows = [
+const rows: { feature: string; traditional: boolean | "mixed"; freelancer: boolean | "mixed"; us: boolean | "mixed" }[] = [
   { feature: "Speed of Delivery", traditional: false, freelancer: "mixed", us: true },
   { feature: "Predictable Pricing", traditional: false, freelancer: false, us: true },
   { feature: "Single Point of Contact", traditional: false, freelancer: true, us: true },
